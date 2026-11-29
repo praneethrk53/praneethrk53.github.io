@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Multi-agent orchestration pipeline",
+    "status": "In progress",
+    "summary": "A pipeline that coordinates multiple LLM agents across local and cloud infrastructure. Replace this text with what it does, why you built it and what you learned.",
+    "tech": ["Python", "LLMs", "Agents"],
+    "github": "",
+    "demo": "",
+    "writeup": ""
+  },
+  {
+    "title": "Your next project",
+    "status": "Planned",
+    "summary": "Copy this block to add a project. Leave github, demo or writeup empty and that link simply won't show.",
+    "tech": ["Tag one", "Tag two"],
+    "github": "",
+    "demo": "",
+    "writeup": ""
+  }
+]
